@@ -1,0 +1,3 @@
+# Installer download cache (mods, Forge installer, portable JRE)
+.cache/
+*.part
