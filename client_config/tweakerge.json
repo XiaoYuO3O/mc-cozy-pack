@@ -1,0 +1,10 @@
+{
+  "Generic": {
+    "periodicAttackInterval": 12
+  },
+  "TweakHotkeys": {
+    "tweakFreeCamera": "F6",
+    "tweakHoldAttack": "F7",
+    "tweakPeriodicAttack": "F8"
+  }
+}

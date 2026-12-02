@@ -70,6 +70,14 @@
       "size": 619166
     },
     {
+      "mod_id": "displaydelight",
+      "file": "displaydelight-1.7.0.jar",
+      "side": "both",
+      "url": "https://cdn.modrinth.com/data/yXepZhp8/versions/fbMqu6gy/displaydelight-1.7.0.jar",
+      "sha1": "ee5cd8126ec4053a6a50ae1f2af434b91ab6d42e",
+      "size": 1163304
+    },
+    {
       "mod_id": "embeddium",
       "file": "embeddium-0.3.31+mc1.20.1.jar",
       "side": "client",
@@ -102,12 +110,28 @@
       "size": 123034
     },
     {
+      "mod_id": "fusion",
+      "file": "fusion-1.3.16-forge-mc1.20.1.jar",
+      "side": "client",
+      "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/w0vXLzFW/fusion-1.3.16-forge-mc1.20.1.jar",
+      "sha1": "bdaea06e0900a21d01b47389f256c99875f5824e",
+      "size": 972917
+    },
+    {
       "mod_id": "inventoryessentials",
       "file": "inventoryessentials-forge-1.20.1-8.2.19.jar",
       "side": "both",
       "url": "https://cdn.modrinth.com/data/Boon8xwi/versions/BhuVHyaA/inventoryessentials-forge-1.20.1-8.2.19.jar",
       "sha1": "fafa9ca25f05724221a5cede4891a491beaab960",
       "size": 170028
+    },
+    {
+      "mod_id": "inventoryprofilesnext",
+      "file": "InventoryProfilesNext-forge-1.20-1.10.20.jar",
+      "side": "client",
+      "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/CrtAI3P9/InventoryProfilesNext-forge-1.20-1.10.20.jar",
+      "sha1": "979e74fa10b24a7d7c4d9aeb5824b80f4f9235cf",
+      "size": 1457354
     },
     {
       "mod_id": "jade",
@@ -124,6 +148,14 @@
       "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar",
       "sha1": "b937806f542099faf1b8df9b88ab425158a55183",
       "size": 6629966
+    },
+    {
+      "mod_id": "kotlinforforge",
+      "file": "kotlinforforge-4.12.0-all.jar",
+      "side": "client",
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar",
+      "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22",
+      "size": 7442998
     },
     {
       "mod_id": "doapi",
@@ -148,6 +180,22 @@
       "url": "https://cdn.modrinth.com/data/1DWmBJVA/versions/2I4cH49O/letsdo-vinery-forge-1.4.41.jar",
       "sha1": "68ed3fa9524bef601064f49f60a30423db2f8fdc",
       "size": 2041283
+    },
+    {
+      "mod_id": "libipn",
+      "file": "libIPN-forge-1.20-4.0.2.jar",
+      "side": "client",
+      "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/pdAXmKcS/libIPN-forge-1.20-4.0.2.jar",
+      "sha1": "3e7c7fcdc037a6ae3d9146e718d87fc83f88f6d5",
+      "size": 693301
+    },
+    {
+      "mod_id": "mafglib",
+      "file": "MaFgLib-0.1.14-mc1.20.1.jar",
+      "side": "client",
+      "url": "https://cdn.modrinth.com/data/SKI34J7B/versions/adXONMb5/MaFgLib-0.1.14-mc1.20.1.jar",
+      "sha1": "fd18a3d8a9a72ee27cbb709a88c061b2347d2244",
+      "size": 521709
     },
     {
       "mod_id": "mezz_config",
@@ -215,11 +263,11 @@
     },
     {
       "mod_id": "slashblade_addon",
-      "file": "SJAP_Resharpened-1.20.1-1.2.16+cozy.1.jar",
+      "file": "SJAP_Resharpened-1.20.1-1.2.16+cozy.2.jar",
       "side": "both",
-      "local": "mods/SJAP_Resharpened-1.20.1-1.2.16+cozy.1.jar",
-      "sha1": "f3bbe980e08ed303d484f6af0ff89e2024c9e042",
-      "size": 3428084
+      "local": "mods/SJAP_Resharpened-1.20.1-1.2.16+cozy.2.jar",
+      "sha1": "bc10713ab711a2bca4f0d9b960d304c91e70f91f",
+      "size": 3429563
     },
     {
       "mod_id": "slashblade",
@@ -246,6 +294,14 @@
       "size": 1786642
     },
     {
+      "mod_id": "tweakerge",
+      "file": "Tweakerge-0.1.5-mc1.20.1.jar",
+      "side": "client",
+      "url": "https://cdn.modrinth.com/data/yke6wdGF/versions/CYN4k7x6/Tweakerge-0.1.5-mc1.20.1.jar",
+      "sha1": "6b0eaf253e42e90836a2e934c318488b9ff59a24",
+      "size": 345589
+    },
+    {
       "mod_id": "waystones",
       "file": "waystones-forge-1.20.1-14.1.21.jar",
       "side": "both",
@@ -268,6 +324,30 @@
       "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar",
       "sha1": "6715c1d3758a3805589d82c41dc581537fe185cd",
       "size": 1429424
+    }
+  ],
+  "resource_packs": [
+    {
+      "name": "Fusion Connected Glass",
+      "file": "Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip",
+      "enable": true,
+      "url": "https://cdn.modrinth.com/data/xuN3KzPl/versions/oYKivjVk/Fusion%20Connected%20Glass%20v1.0.1%20for%20Minecraft%201.20-1.21.8.zip",
+      "sha1": "48210e165b4df035509c2cdaba654afdb0ad27b3",
+      "size": 191578
+    },
+    {
+      "name": "Cozy 繁體中文補完",
+      "file": "cozy-zh-tw.zip",
+      "enable": true,
+      "local": "resourcepacks/cozy-zh-tw.zip",
+      "sha1": "2f177698f537a97177c1747944553993162d0db4",
+      "size": 72893
+    }
+  ],
+  "client_configs": [
+    {
+      "file": "config/tweakerge.json",
+      "local": "client_config/tweakerge.json"
     }
   ]
 }

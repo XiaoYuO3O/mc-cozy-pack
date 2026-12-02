@@ -2,7 +2,7 @@
 
 > 情境：**網咖的 Windows 電腦**（通常沒有 git、重開機會還原），使用**官方 Minecraft Launcher**。
 > 你的任務：在這台電腦裝好本模組包，讓玩家能連進同一間網咖另一台電腦開的伺服器。全程約 3–8 分鐘。
-> 本倉庫只放安裝腳本與 1 個自製 Fork 模組（SJAP +cozy.1）；其餘 32 個模組由腳本從 **Modrinth 官方 CDN** 下載並逐一驗證 SHA-1。
+> 本倉庫只放安裝腳本與 1 個自製 Fork 模組（SJAP +cozy.2）；其餘 39 個模組由腳本從 **Modrinth 官方 CDN** 下載並逐一驗證 SHA-1。
 
 ## 0. 先確認（任何一項不符就停下來請玩家處理，不要代為登入或輸入密碼）
 1. 玩家已在**官方 Minecraft Launcher** 登入自己的帳號，並**按過一次「遊玩」進到主選單後關閉遊戲**（這會產生 `%APPDATA%\.minecraft\launcher_profiles.json` 與 Java 執行環境）。
@@ -22,7 +22,7 @@ Expand-Archive "$base\mc-cozy-pack.zip" $base -Force      # 解壓後資料夾�
 powershell -NoProfile -ExecutionPolicy Bypass -File "$env:USERPROFILE\mc-cozy-pack-main\install_client.ps1" -ServerAddress "<伺服器位址>"
 ```
 - 位址未知時省略 `-ServerAddress`。
-- 腳本會：下載並驗證 33 個模組 → 安裝 Forge `1.20.1-47.4.28`（已裝過自動略過）→ 把舊 `mods\*.jar` 備份到 `.minecraft\mods_backup_<時間>` 再裝新版 → 依電腦記憶體設定 RAM → 把伺服器加進多人清單（僅在 `servers.dat` 不存在時）。
+- 腳本會：下載並驗證 40 個模組 → 安裝 Forge `1.20.1-47.4.28`（已裝過自動略過）→ 把舊 `mods\*.jar` 備份到 `.minecraft\mods_backup_<時間>` 再裝新版 → 安裝並啟用材質包（無縫玻璃、繁中補完）、首次寫入 Tweakerge 預設熱鍵 → 依電腦記憶體設定 RAM → 把伺服器加進多人清單（僅在 `servers.dat` 不存在時）。
 - 腳本可重複執行（已下載的模組會快取在 `.cache\`）。
 
 ## 3. 失敗時
@@ -44,3 +44,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$env:USERPROFILE\mc-cozy-pa
 ## 禁止事項
 - 不要修改本倉庫檔案、不要刪除 `.minecraft` 內任何存檔或 `mods_backup_*`。
 - 不要另外加裝或移除模組（伺服器會因模組不一致拒絕連線）。
+- 本倉庫的客戶端完全不需要 GitHub 帳號；**不要執行任何 GitHub 登出／`cmdkey` 刪除指令**（同一台若也是伺服器主機，收工一律交給伺服器倉庫的 `end_session.ps1`）。

@@ -197,6 +197,72 @@ $installedCount = @(Get-ChildItem -LiteralPath $modsDest -Filter '*.jar' -File).
 Write-Host "Installed $installedCount mods to $modsDest" -ForegroundColor Green
 
 # ---------------------------------------------------------------------------
+# Cosmetic extras: failures here only warn - the game and server connection still work without them.
+Write-Host "=== 5b. Resource packs (seamless glass, zh_tw strings) & default settings ===" -ForegroundColor Cyan
+try {
+  $rpDir = Join-Path $mcDir "resourcepacks"
+  New-Item -ItemType Directory -Force -Path $rpDir | Out-Null
+  $enable = @()
+  foreach ($rp in @($lock.resource_packs)) {
+    if (-not $rp) { continue }
+    $dest = Join-Path $rpDir $rp.file
+    if ($rp.local) {
+      $src = Join-Path $repoRoot $rp.local
+    } else {
+      $src = Join-Path $cacheDir $rp.file
+      if (-not ((Test-Path -LiteralPath $src) -and ((Get-Sha1 $src) -eq $rp.sha1))) {
+        Write-Host "  downloading $($rp.file)"
+        Save-Download -Url $rp.url -OutFile $src
+      }
+    }
+    if ((Get-Sha1 $src) -ne $rp.sha1) { throw "SHA-1 mismatch for resource pack $($rp.file)" }
+    Copy-Item -LiteralPath $src -Destination $dest -Force
+    if ($rp.enable) { $enable += "file/$($rp.file)" }
+    Write-Host "  $($rp.name) -> $dest"
+  }
+
+  # Turn the packs on in options.txt (keeps every other setting and the player's own packs).
+  if ($enable.Count -gt 0) {
+    $optPath = Join-Path $mcDir "options.txt"
+    $lines = @()
+    if (Test-Path -LiteralPath $optPath) {
+      $lines = @([System.IO.File]::ReadAllLines($optPath, $utf8NoBom))
+      Copy-Item -LiteralPath $optPath -Destination "$optPath.cozy.bak" -Force
+    }
+    $packs = @("vanilla", "mod_resources")
+    $idx = -1
+    for ($i = 0; $i -lt $lines.Count; $i++) {
+      if ($lines[$i].StartsWith("resourcePacks:")) {
+        $idx = $i
+        # PowerShell 5.1 emits a JSON array as ONE object; re-pipe it so it is enumerated on 5.1 and 7.
+        try { $packs = @(($lines[$i].Substring(14) | ConvertFrom-Json) | ForEach-Object { [string]$_ }) } catch { }
+      }
+    }
+    foreach ($p in $enable) { if ($packs -notcontains $p) { $packs += $p } }
+    $quoted = $packs | ForEach-Object { '"' + ($_ -replace '\\', '\\' -replace '"', '\"') + '"' }
+    $newLine = "resourcePacks:[" + ($quoted -join ",") + "]"
+    if ($idx -ge 0) { $lines[$idx] = $newLine } else { $lines += $newLine }
+    [System.IO.File]::WriteAllLines($optPath, [string[]]$lines, $utf8NoBom)
+    Write-Host "  Enabled $($enable.Count) resource pack(s) in options.txt"
+  }
+
+  # First-install defaults only: a player's existing config is never overwritten.
+  foreach ($c in @($lock.client_configs)) {
+    if (-not $c) { continue }
+    $dest = Join-Path $mcDir $c.file
+    if (Test-Path -LiteralPath $dest) {
+      Write-Host "  $($c.file) already exists - keeping your settings."
+    } else {
+      New-Item -ItemType Directory -Force -Path (Split-Path -Parent $dest) | Out-Null
+      Copy-Item -LiteralPath (Join-Path $repoRoot $c.local) -Destination $dest
+      Write-Host "  Default settings -> $($c.file)"
+    }
+  }
+} catch {
+  Write-Warning "Resource packs / default settings skipped ($($_.Exception.Message)). The game still works; glass may show seams."
+}
+
+# ---------------------------------------------------------------------------
 Write-Host "=== 6. Setting launcher profile RAM ===" -ForegroundColor Cyan
 $ramGb = 0
 try { $ramGb = [math]::Floor((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1GB) } catch { }
