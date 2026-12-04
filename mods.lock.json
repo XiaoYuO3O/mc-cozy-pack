@@ -70,6 +70,22 @@
       "size": 619166
     },
     {
+      "mod_id": "diegesis",
+      "file": "diegesis-forge-1.20.1-1.0.0-beta.21.jar",
+      "side": "both",
+      "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/40kmjYC9/diegesis-forge-1.20.1-1.0.0-beta.21.jar",
+      "sha1": "50f9860ff5942a36905fedd39ae4dabecf60d71b",
+      "size": 1428305
+    },
+    {
+      "mod_id": "dinnerware",
+      "file": "dinnerware-1.1.1-1.20.1-forge.jar",
+      "side": "both",
+      "url": "https://cdn.modrinth.com/data/TcN3MJnS/versions/QEy8mTrA/dinnerware-1.1.1-1.20.1-forge.jar",
+      "sha1": "1aef459a2768b28546c61cca5ec4af1e0e6db2ea",
+      "size": 475873
+    },
+    {
       "mod_id": "displaydelight",
       "file": "displaydelight-1.7.0.jar",
       "side": "both",
@@ -118,20 +134,20 @@
       "size": 972917
     },
     {
+      "mod_id": "handson_delight",
+      "file": "handson_delight-forge-1.20.1-1.7.1.jar",
+      "side": "both",
+      "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/TkKtCCCY/handson_delight-forge-1.20.1-1.7.1.jar",
+      "sha1": "2962f8afb818da3b5cdade43ca8439fb5edc7ecb",
+      "size": 1661971
+    },
+    {
       "mod_id": "inventoryessentials",
       "file": "inventoryessentials-forge-1.20.1-8.2.19.jar",
       "side": "both",
       "url": "https://cdn.modrinth.com/data/Boon8xwi/versions/BhuVHyaA/inventoryessentials-forge-1.20.1-8.2.19.jar",
       "sha1": "fafa9ca25f05724221a5cede4891a491beaab960",
       "size": 170028
-    },
-    {
-      "mod_id": "inventoryprofilesnext",
-      "file": "InventoryProfilesNext-forge-1.20-1.10.20.jar",
-      "side": "client",
-      "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/CrtAI3P9/InventoryProfilesNext-forge-1.20-1.10.20.jar",
-      "sha1": "979e74fa10b24a7d7c4d9aeb5824b80f4f9235cf",
-      "size": 1457354
     },
     {
       "mod_id": "jade",
@@ -150,12 +166,12 @@
       "size": 6629966
     },
     {
-      "mod_id": "kotlinforforge",
-      "file": "kotlinforforge-4.12.0-all.jar",
-      "side": "client",
-      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar",
-      "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22",
-      "size": 7442998
+      "mod_id": "legendary_farming",
+      "file": "legendary_farming-1.20.1-1.7.0.jar",
+      "side": "both",
+      "url": "https://cdn.modrinth.com/data/gCIt1DtZ/versions/QsWu6gyC/legendary_farming-1.20.1-1.7.0.jar",
+      "sha1": "6a608340c735da5850a430b8874a16a3b1f42460",
+      "size": 90349
     },
     {
       "mod_id": "doapi",
@@ -180,14 +196,6 @@
       "url": "https://cdn.modrinth.com/data/1DWmBJVA/versions/2I4cH49O/letsdo-vinery-forge-1.4.41.jar",
       "sha1": "68ed3fa9524bef601064f49f60a30423db2f8fdc",
       "size": 2041283
-    },
-    {
-      "mod_id": "libipn",
-      "file": "libIPN-forge-1.20-4.0.2.jar",
-      "side": "client",
-      "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/pdAXmKcS/libIPN-forge-1.20-4.0.2.jar",
-      "sha1": "3e7c7fcdc037a6ae3d9146e718d87fc83f88f6d5",
-      "size": 693301
     },
     {
       "mod_id": "mafglib",
@@ -340,8 +348,8 @@
       "file": "cozy-zh-tw.zip",
       "enable": true,
       "local": "resourcepacks/cozy-zh-tw.zip",
-      "sha1": "2f177698f537a97177c1747944553993162d0db4",
-      "size": 72893
+      "sha1": "381c145db8efb0a1793a2961e4b240976bf1a9a2",
+      "size": 72598
     }
   ],
   "client_configs": [
