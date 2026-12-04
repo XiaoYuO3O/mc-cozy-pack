@@ -242,6 +242,18 @@ try {
     $quoted = $packs | ForEach-Object { '"' + ($_ -replace '\\', '\\' -replace '"', '\"') + '"' }
     $newLine = "resourcePacks:[" + ($quoted -join ",") + "]"
     if ($idx -ge 0) { $lines[$idx] = $newLine } else { $lines += $newLine }
+    # Unbind Oculus/Iris shader reload key (default 'R') so it never clashes with JEI / Ore Excavation.
+    $irisIdx = -1
+    for ($i = 0; $i -lt $lines.Count; $i++) {
+      if ($lines[$i].StartsWith("key_iris.keybind.reload:")) { $irisIdx = $i; break }
+    }
+    if ($irisIdx -ge 0) {
+      if ($lines[$irisIdx] -eq "key_iris.keybind.reload:key.keyboard.r") {
+        $lines[$irisIdx] = "key_iris.keybind.reload:key.keyboard.unknown"
+      }
+    } else {
+      $lines += "key_iris.keybind.reload:key.keyboard.unknown"
+    }
     [System.IO.File]::WriteAllLines($optPath, [string[]]$lines, $utf8NoBom)
     Write-Host "  Enabled $($enable.Count) resource pack(s) in options.txt"
   }

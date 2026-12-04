@@ -190,6 +190,14 @@
       "size": 1539376
     },
     {
+      "mod_id": "furniture",
+      "file": "letsdo-furniture-forge-1.0.4.jar",
+      "side": "both",
+      "url": "https://cdn.modrinth.com/data/3JQDJrYW/versions/CGCP1SRw/letsdo-furniture-forge-1.0.4.jar",
+      "sha1": "272cdaa252b23888ad7fae6959bdfe89317a35bd",
+      "size": 2816299
+    },
+    {
       "mod_id": "vinery",
       "file": "letsdo-vinery-forge-1.4.41.jar",
       "side": "both",
@@ -230,6 +238,14 @@
       "size": 76237
     },
     {
+      "mod_id": "nemos_inventory_sorting",
+      "file": "nemos-inventory-sorting-Forge-1.20.1-1.22.1-all.jar",
+      "side": "client",
+      "url": "https://cdn.modrinth.com/data/JHgf35QL/versions/eB1GcOMu/nemos-inventory-sorting-Forge-1.20.1-1.22.1-all.jar",
+      "sha1": "a2c1aac79945260c8736e271e018ed7d925ea3bf",
+      "size": 348750
+    },
+    {
       "mod_id": "nethersdelight",
       "file": "nethersdelight-1.20.1-4.0.jar",
       "side": "both",
@@ -244,6 +260,14 @@
       "url": "https://cdn.modrinth.com/data/DGiq4ZSW/versions/9jLLNENb/oceansdelight-1.0.2-1.20.jar",
       "sha1": "32af985453bde77bfa56d59cdfb11cab5662c8e1",
       "size": 90353
+    },
+    {
+      "mod_id": "oculus",
+      "file": "oculus-mc1.20.1-1.8.0.jar",
+      "side": "client",
+      "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+      "sha1": "984f774e71790deaec674c7587bd24e0711871b2",
+      "size": 2131823
     },
     {
       "mod_id": "oreexcavation",
@@ -308,6 +332,14 @@
       "url": "https://cdn.modrinth.com/data/yke6wdGF/versions/CYN4k7x6/Tweakerge-0.1.5-mc1.20.1.jar",
       "sha1": "6b0eaf253e42e90836a2e934c318488b9ff59a24",
       "size": 345589
+    },
+    {
+      "mod_id": "vintagedelight",
+      "file": "vintagedelight-0.1.6.jar",
+      "side": "both",
+      "url": "https://cdn.modrinth.com/data/T7XZLHGD/versions/q8Ght7Bo/vintagedelight-0.1.6.jar",
+      "sha1": "279a68afc8d815e957cabc689e925cdaf7578109",
+      "size": 1120218
     },
     {
       "mod_id": "waystones",
